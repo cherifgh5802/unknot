@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unknot: find the words that get misheard</title>
+<meta name="description" content="Read a line out loud. Every word a listener would mishear becomes a knot in the string. Then untie them.">
+<meta name="theme-color" content="#c9ddf2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c9ddf2'/%3E%3Cpath d='M2 16h12a6 6 0 1 0-6-6c0 9 16 3 16 12a6 6 0 1 1-6-6h12' fill='none' stroke='%23d32438' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./" aria-label="Unknot, start over"><svg viewBox="0 0 60 32" aria-hidden="true"><path d="M1 16h27a7 7 0 1 0-7-7c0 9 18 5 18 14a7 7 0 1 1-7-7h27"/></svg>unknot</a>
+  <nav><a href="#sounds">Sounds</a><a href="#about">How it listens</a><button class="sound" type="button" aria-pressed="true">Clicks on</button></nav>
+</header>
+
+<main id="stage" data-state="ready">
+  <section class="said" aria-label="Line to read">
+    <div class="intro"><h1>Read this out loud. We’ll show you which words get tangled.</h1></div>
+    <div class="modes" role="group" aria-label="Kind of line">
+      <button type="button" data-mode="everyday" aria-pressed="true">Everyday</button><button type="button" data-mode="work" aria-pressed="false">At work</button><button type="button" data-mode="twisters" aria-pressed="false">Tongue twisters</button><button type="button" data-mode="own" aria-pressed="false">Your own</button>
+    </div>
+    <p class="where" id="where"></p>
+    <div class="line" id="line" lang="en"></div>
+  </section>
+  <canvas id="twine" aria-hidden="true"></canvas>
+  <section class="heard" aria-label="What came through">
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <div class="actions" id="actions"></div>
+    <div class="bench" id="bench"></div>
+  </section>
+</main>
+
+<section class="sounds" id="sounds">
+  <h2>Practise one sound</h2>
+  <p>Pick a sound and read eight words that use it. Sounds that tied knots in your rounds are marked.</p>
+  <div class="grid" id="grid"></div>
+  <div id="past"></div>
+</section>
+
+<section class="about" id="about">
+  <h2>How it listens</h2>
+  <details><summary>What makes a knot?</summary><p>A speech model writes down the letters it hears, with no dictionary to tidy them up. If those letters stray too far from the word on the page, that word becomes a knot, and you see what came through instead.</p></details>
+  <details><summary>Does it judge my accent?</summary><p>Not on purpose, but it isn’t neutral. The model learned from people reading audiobooks, mostly with American accents, so it can trip on a word that a person would understand. Treat a knot as a hint. Listen to your own recording before you believe it.</p></details>
+  <details><summary>Where does my voice go?</summary><p>Nowhere. The recording is checked inside your browser and disappears when you close or reload the page. Only your scores are kept, on this device.</p></details>
+  <details><summary>Why is there a download the first time?</summary><p>The listening model is about 95 MB. Your browser fetches it once and normally keeps it, so later rounds start straight away.</p></details>
+  <details><summary>Why do the words change width?</summary><p>That is your own timing. Words you stretched are set wide, and words you rushed are set narrow.</p></details>
+  <p class="keys"><kbd>Space</kbd> start or finish <kbd>N</kbd> another line <kbd>Esc</kbd> stop</p>
+</section>
+<script type="module" src="app.js"></script>
+<noscript><p>Unknot needs JavaScript to listen to you.</p></noscript>
+</body>
+</html>

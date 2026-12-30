@@ -1,0 +1,63 @@
+// Practice lines. The id is also the name of the recorded voice clip.
+export const LINES = {
+  everyday: [
+    ['e1', 'We watched the river through the kitchen window.'],
+    ['e2', 'Could you put the blue chairs in the other room?'],
+    ['e3', 'My sister bought three red apples and a loaf of bread.'],
+    ['e4', 'The last bus leaves at half past eleven.'],
+    ['e5', 'They live on the fourth floor, above the bakery.'],
+    ['e6', 'I usually wash the dishes while she reads the news.'],
+    ['e7', 'It rained all week, so we never opened the pool.'],
+    ['e8', 'Please leave your wet shoes by the front door.'],
+    ['e9', 'He thought the weather would be better in June.'],
+  ],
+  work: [
+    ['w1', 'Can we push the meeting back to Thursday morning?'],
+    ['w2', 'I worked with a small team on a very large project.'],
+    ['w3', 'The first version was slow, so we built it again.'],
+    ['w4', 'Let me share my screen and walk you through it.'],
+    ['w5', 'Our customers asked for a shorter and clearer bill.'],
+    ['w6', 'I will send the full report before the end of the day.'],
+    ['w7', 'We chose the cheaper option and saved three months.'],
+    ['w8', 'What would you change if you had another year?'],
+  ],
+  twisters: [
+    ['t1', 'She sells sea shells by the sea shore.'],
+    ['t2', 'Red lorry, yellow lorry, red lorry, yellow lorry.'],
+    ['t3', 'Three free throws flew through the thick fog.'],
+    ['t4', 'Fresh fried fish, fish fresh fried.'],
+    ['t5', 'A proper copper coffee pot.'],
+    ['t6', 'Six slippery snails slid slowly seaward.'],
+    ['t7', 'Which witch wished which wicked wish?'],
+    ['t8', 'He threw three balls through the third hole.'],
+  ],
+};
+
+// Eight words per sound, and how to make it.
+export const SOUNDS = {
+  th: ['th', 'Rest the tip of your tongue between your teeth and let the air out over it.', 'thunder healthy another birthday thirsty weather mouth nothing'],
+  r: ['r', 'Pull your tongue back without letting it touch the roof of your mouth.', 'river carrot mirror around orange train story bright'],
+  l: ['l', 'Press the tip of your tongue just behind your top teeth and hold it there.', 'lemon yellow balloon alive milk village lucky circle'],
+  v: ['v', 'Touch your top teeth to your lower lip and hum.', 'very seven clever visit travel over voice river'],
+  w: ['w', 'Make a small round shape with your lips, then open them. No teeth.', 'water always window between wool sandwich winter away'],
+  p: ['p', 'Close your lips, then let go with a small puff of air.', 'paper happy apple piano open purple people soap'],
+  b: ['b', 'Close your lips and start your voice before they open.', 'butter table rabbit above bridge cabbage baby number'],
+  s: ['s', 'Teeth nearly closed, tongue behind them, long thin stream of air.', 'summer listen basket sister sunny outside glass seven'],
+  sh: ['sh', 'Push your lips forward a little and let out a wide, soft stream of air.', 'shower shelter finish shadow mushroom shoulder fresh wishes'],
+  ch: ['ch', 'Start as if to say t, then let it burst into sh.', 'chicken teacher kitchen chapter chocolate march catch cheese'],
+  j: ['j', 'Start as if to say d, then let it buzz.', 'jacket orange joking garage june bridge jungle village'],
+  h: ['h', 'Just breathe out, as if fogging a mirror, straight into the next sound.', 'happy behind hotel ahead hungry hello horse holiday'],
+  f: ['f', 'Touch your top teeth to your lower lip and blow. No voice.', 'coffee family before finger office football fifty breakfast'],
+  t: ['t', 'Tap your tongue behind your top teeth and release a sharp breath.', 'tomato winter table hotel ticket until minute twenty'],
+  d: ['d', 'Tap your tongue behind your top teeth with your voice already on.', 'dinner ready garden under window today bread idea'],
+  k: ['k', 'Lift the back of your tongue, stop the air, then let it go.', 'kitchen market pocket coffee second bacon cookie music'],
+  g: ['g', 'Lift the back of your tongue with your voice on, then let go.', 'garden sugar again august gate hungry begin green'],
+  m: ['m', 'Lips closed, hum through your nose.', 'morning summer lemon tomorrow number music camera family'],
+  n: ['n', 'Tongue behind your top teeth, hum through your nose.', 'never dinner money window morning seven evening funny'],
+  a: ['a', 'Drop your jaw further than feels natural.', 'apple camera happy basket planet family travel jacket'],
+  e: ['e', 'Spread your lips slightly. Keep it short in bed, long in green.', 'seven ready lemon green evening better breakfast sleep'],
+  i: ['i', 'Keep it short and relaxed in ship, wide open in bike.', 'winter minute finish kitchen river bicycle live sister'],
+  o: ['o', 'Round your lips and keep them round until the sound ends.', 'ocean open pocket orange hotel piano coffee over'],
+  u: ['u', 'Relaxed mouth in sun, tight round lips in blue.', 'summer music under blue hungry lucky sugar number'],
+};
+for (const s of Object.values(SOUNDS)) s[2] = s[2].split(' ');
